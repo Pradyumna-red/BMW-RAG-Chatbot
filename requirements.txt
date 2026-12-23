@@ -4,3 +4,6 @@ google-generativeai
 sentence-transformers
 langchain-text-splitters
 langchain-huggingface
+langchain-chroma
+chromadb
+langchain-core
